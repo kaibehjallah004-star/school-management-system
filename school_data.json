@@ -1,0 +1,112 @@
+{
+    "students": [
+        {
+            "id": "1115",
+            "name": "Emmanuel Doloken",
+            "grade": "10",
+            "dob": "12/08/1999",
+            "gender": "M",
+            "phone": "0888976543"
+        },
+        {
+            "id": "1117",
+            "name": "Prince Ballah",
+            "grade": "4",
+            "dob": "10/02/2013",
+            "gender": "M",
+            "phone": "077889996"
+        },
+        {
+            "id": "1110",
+            "name": "Musu Harris",
+            "grade": "12",
+            "dob": "17/09/2004",
+            "gender": "F",
+            "phone": "07777657865"
+        }
+    ],
+    "teachers": [
+        {
+            "id": "1919",
+            "name": "Mr Brown",
+            "grade": "Eleven",
+            "qualification": "BSc",
+            "subjects": "English",
+            "phone": "0777686547",
+            "subject": "English"
+        },
+        {
+            "id": "2020",
+            "name": "Mr Jays",
+            "qualification": "MSc",
+            "subjects": "Bible",
+            "phone": "07778937465",
+            "subject": "Bible"
+        },
+        {
+            "id": "1515",
+            "name": "Mr Leo",
+            "qualification": "MA",
+            "subjects": "Drawing",
+            "phone": "08888897659",
+            "subject": "Drawing"
+        }
+    ],
+    "subjects": [
+        {
+            "id": "101",
+            "name": "Physics"
+        },
+        {
+            "id": "109",
+            "name": "French"
+        },
+        {
+            "id": "202",
+            "name": "Biology"
+        }
+    ],
+    "subject_assignments": [
+        {
+            "subject": "Math",
+            "grade": "Twelve Grade"
+        }
+    ],
+    "grades": [
+        {
+            "id": "5",
+            "name": "Fifth Grade"
+        },
+        {
+            "id": "6",
+            "name": "Sixth Grade"
+        },
+        {
+            "id": "7",
+            "name": "Seventh Grade"
+        }
+    ],
+    "enrollments": [
+        {
+            "student_id": "1115",
+            "grade_id": "7"
+        }
+    ],
+    "scores": [
+        {
+            "student_id": "1115",
+            "teacher_id": "1919",
+            "score": "90"
+        },
+        {
+            "student_id": "1117",
+            "teacher_id": "2020",
+            "score": "76"
+        },
+        {
+            "student_id": "1110",
+            "teacher_id": "1919",
+            "score": "83"
+        }
+    ]
+}
